@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'pvp-combat-hotzones-Enemies'
+author 'openlewa'
 description 'Merryweather mercenaries and copied helper-unit attackers for hotzones'
 version '1.0.0'
 
